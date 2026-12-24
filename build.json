@@ -1,0 +1,16 @@
+{
+  "version": "0.4.4-mobile-web.20261224",
+  "anniversary": "August 8th",
+  "pack_sha256": "ca087013ffe8a6e8c1705b8b52c6dbbdceff6ad144bec06713c54b64d66ce9b7",
+  "controls": "large circular thumb controls",
+  "minimum_direction_px": 48,
+  "minimum_action_px": 64,
+  "direct_menu_taps": true,
+  "hosted_pack": "index-0.4.4.pck",
+  "hosted_css": "mobile-0.2.4.css",
+  "hosted_controls": "mobile-controls-0.2.3.js",
+  "loading_logo": "original Pokemon wordmark and eight-color Love title art",
+  "game_pack_changed": true,
+  "engine": "Godot 4.8 stable",
+  "catch_challenges": 7
+}
