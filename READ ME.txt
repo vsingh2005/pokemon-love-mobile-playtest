@@ -1,5 +1,5 @@
 POKEMON LOVE - MOBILE BROWSER PLAYTEST
-Version 0.4.4 / 24 December 2026
+Version 0.4.5 / 25 December 2026
 
 PLAYING
 This is the web version, designed for iPhone Safari and Android Chrome.
@@ -26,7 +26,7 @@ Private browsing and clearing website data can remove saved progress.
 
 HOSTING THESE FILES
 Upload this folder's contents to an HTTPS static web host.
-Keep index.html, index.js, index.wasm, index-0.4.4.pck, both audio worklet files,
+Keep index.html, index.js, index.wasm, index-0.4.5.pck, both audio worklet files,
 the mobile control files, font, manifest and images together with their names.
 The starting page is index.html.
 The host must serve .wasm as application/wasm.
